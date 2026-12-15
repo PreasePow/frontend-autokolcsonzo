@@ -1,0 +1,81 @@
+{
+  "cars": [
+    {
+      "id": 1,
+      "brand": "Toyota",
+      "model": "Corolla",
+      "photo": "https://picsum.photos/seed/car1/400/300",
+      "year": 2021,
+      "fuel": "hybrid",
+      "mileageKm": 45000,
+      "pricePerDay": 14990,
+      "automatic": true,
+      "available": true,
+      "description": "Takarékos, kényelmes hibrid szedán városi és országúti utakra."
+    },
+    {
+      "id": 2,
+      "brand": "Suzuki",
+      "model": "Swift",
+      "photo": "https://picsum.photos/seed/car2/400/300",
+      "year": 2019,
+      "fuel": "petrol",
+      "mileageKm": 98500,
+      "pricePerDay": 9990,
+      "automatic": false,
+      "available": true,
+      "description": "Kis méretű, fürge autó, könnyen parkolható a belvárosban."
+    },
+    {
+      "id": 3,
+      "brand": "Tesla",
+      "model": "Model 3",
+      "photo": "https://picsum.photos/seed/car3/400/300",
+      "year": 2023,
+      "fuel": "electric",
+      "mileageKm": 12000,
+      "pricePerDay": 29990,
+      "automatic": true,
+      "available": false,
+      "description": "Elektromos szedán nagy hatótávval, jelenleg foglalt."
+    },
+    {
+      "id": 4,
+      "brand": "Škoda",
+      "model": "Octavia Combi",
+      "photo": "https://picsum.photos/seed/car4/400/300",
+      "year": 2016,
+      "fuel": "diesel",
+      "mileageKm": 231000,
+      "pricePerDay": 12490,
+      "automatic": false,
+      "available": true,
+      "description": "Tágas kombi nagy csomagtartóval, családi utazásokra."
+    },
+    {
+      "id": 5,
+      "brand": "Dacia",
+      "model": "Sandero",
+      "photo": "https://picsum.photos/seed/car5/400/300",
+      "year": 2026,
+      "fuel": "petrol",
+      "mileageKm": 0,
+      "pricePerDay": 8990,
+      "automatic": false,
+      "available": true,
+      "description": "Vadonatúj, még egyetlen bérlés sem volt vele."
+    },
+    {
+      "id": 6,
+      "brand": "Volkswagen",
+      "model": "ID.3",
+      "photo": "https://picsum.photos/seed/car6/400/300",
+      "year": 2022,
+      "fuel": "electric",
+      "mileageKm": 38700,
+      "pricePerDay": 19990,
+      "automatic": true,
+      "available": true
+    }
+  ]
+}
